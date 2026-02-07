@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>كلان WAR - أقوى كلان في سيرفر صخب Discord | انضم الآن</title>
+    <meta name="description" content="كلان WAR في سيرفر صخب Discord - مجتمع قيمنق عربي احترافي. انضم لأقوى كلان في صخب مع أكثر من 30,000 عضو نشط.">
+    <meta name="keywords" content="صخب, سيرفر صخب, ديسكورد صخب, كلان WAR, Discord عربي, سيرفر ديسكورد عربي, مجتمع قيمنق, العاب, كلانات ديسكورد">
+    <meta name="author" content="كلان WAR">
+    <meta name="robots" content="index, follow">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a1f 0%, #1a0a2e 100%);
+            color: #fff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+
+        /* Stars Background */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 3s ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 31, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            z-index: 100;
+            border-bottom: 2px solid rgba(178, 31, 31, 0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #fff;
+            text-decoration: none;
+            letter-spacing: 3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #e57373;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        #themeToggle {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #themeToggle:hover {
+            transform: rotate(180deg);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 101;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: #fff;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 6rem 2rem 2rem;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            text-align: center;
+        }
+
+        .hero-logo {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 2rem;
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #5e35b1 100%);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            font-weight: 900;
+            box-shadow: 0 20px 60px rgba(178, 31, 31, 0.5);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            letter-spacing: 8px;
+            background: linear-gradient(135deg, #fff 0%, #e57373 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .tagline {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #64b5f6;
+        }
+
+        .hero .description {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem auto;
+            max-width: 900px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 2px solid rgba(178, 31, 31, 0.3);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            border-color: #b21f1f;
+            box-shadow: 0 20px 40px rgba(178, 31, 31, 0.4);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #e57373;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 1.2rem 3rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #b21f1f 0%, #5e35b1 100%);
+            color: #fff;
+            box-shadow: 0 10px 30px rgba(178, 31, 31, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(178, 31, 31, 0.6);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: #e57373;
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 3rem;
+            background: linear-gradient(135deg, #fff 0%, #e57373 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 2px solid rgba(178, 31, 31, 0.3);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: #b21f1f;
+            box-shadow: 0 20px 40px rgba(178, 31, 31, 0.4);
+        }
+
+        .feature-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #64b5f6;
+        }
+
+        .feature-card p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* Team */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .team-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 2px solid rgba(178, 31, 31, 0.3);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: #b21f1f;
+            box-shadow: 0 20px 40px rgba(178, 31, 31, 0.4);
+        }
+
+        .team-avatar {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #5e35b1 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            box-shadow: 0 10px 30px rgba(178, 31, 31, 0.4);
+        }
+
+        .team-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 0.5rem;
+            color: #64b5f6;
+        }
+
+        .team-role {
+            color: #e57373;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        /* FAQ */
+        .faq-search {
+            max-width: 600px;
+            margin: 0 auto 3rem;
+        }
+
+        .faq-search input {
+            width: 100%;
+            padding: 1.2rem 2rem;
+            font-size: 1.1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(178, 31, 31, 0.3);
+            border-radius: 50px;
+            color: #fff;
+            backdrop-filter: blur(10px);
+        }
+
+        .faq-search input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.05);
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            border: 2px solid rgba(178, 31, 31, 0.3);
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question {
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+            color: #e57373;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-answer p {
+            padding: 0 2rem 1.5rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 2px solid rgba(178, 31, 31, 0.3);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            border-color: #b21f1f;
+            box-shadow: 0 20px 40px rgba(178, 31, 31, 0.4);
+        }
+
+        .contact-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #64b5f6;
+        }
+
+        .contact-link {
+            color: #e57373;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(10, 10, 31, 0.95);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 2px solid rgba(178, 31, 31, 0.3);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #64b5f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .footer-links a:hover {
+            color: #e57373;
+        }
+
+        /* Back to Top */
+        #backToTop {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #b21f1f 0%, #5e35b1 100%);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 99;
+            box-shadow: 0 5px 15px rgba(178, 31, 31, 0.4);
+        }
+
+        #backToTop.visible {
+            opacity: 1;
+        }
+
+        #backToTop:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(178, 31, 31, 0.6);
+        }
+
+        /* Chat Widget */
+        .chat-widget {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .chat-button {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #b21f1f 0%, #5e35b1 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 5px 25px rgba(178, 31, 31, 0.5);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .chat-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 35px rgba(178, 31, 31, 0.7);
+        }
+
+        .chat-button::before {
+            content: '💬';
+            font-size: 2rem;
+        }
+
+        .chat-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: #ff4444;
+            color: white;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .chat-container {
+            position: fixed;
+            bottom: 90px;
+            left: 20px;
+            width: 380px;
+            height: 550px;
+            background: rgba(10, 10, 31, 0.98);
+            border-radius: 20px;
+            border: 2px solid rgba(178, 31, 31, 0.5);
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            backdrop-filter: blur(20px);
+        }
+
+        .chat-container.active {
+            display: flex;
+        }
+
+        .chat-header {
+            background: linear-gradient(135deg, #b21f1f 0%, #5e35b1 100%);
+            padding: 1.2rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .chat-messages::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .chat-messages::-webkit-scrollbar-thumb {
+            background: rgba(178, 31, 31, 0.5);
+            border-radius: 10px;
+        }
+
+        .message {
+            padding: 0.8rem 1rem;
+            border-radius: 15px;
+            max-width: 80%;
+            word-wrap: break-word;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message.user {
+            background: rgba(100, 181, 246, 0.2);
+            border: 1px solid rgba(100, 181, 246, 0.4);
+            align-self: flex-end;
+        }
+
+        .message.admin {
+            background: rgba(229, 115, 115, 0.2);
+            border: 1px solid rgba(229, 115, 115, 0.4);
+            align-self: flex-start;
+        }
+
+        .message.bot {
+            background: rgba(94, 53, 177, 0.2);
+            border: 1px solid rgba(94, 53, 177, 0.4);
+            align-self: flex-start;
+        }
+
+        .message-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.3rem;
+            font-size: 0.75rem;
+            opacity: 0.8;
+        }
+
+        .message-author {
+            font-weight: bold;
+        }
+
+        .message-author.user {
+            color: #64b5f6;
+        }
+
+        .message-author.admin {
+            color: #e57373;
+        }
+
+        .message-author.bot {
+            color: #9575cd;
+        }
+
+        .message-time {
+            font-size: 0.7rem;
+            opacity: 0.6;
+        }
+
+        .message-content {
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        .typing-indicator {
+            display: none;
+            padding: 0.8rem 1rem;
+            background: rgba(94, 53, 177, 0.2);
+            border: 1px solid rgba(94, 53, 177, 0.4);
+            border-radius: 15px;
+            max-width: 80px;
+            align-self: flex-start;
+        }
+
+        .typing-indicator.active {
+            display: block;
+        }
+
+        .typing-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .typing-dots span {
+            width: 8px;
+            height: 8px;
+            background: #9575cd;
+            border-radius: 50%;
+            animation: typing 1.4s infinite;
+        }
+
+        .typing-dots span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .typing-dots span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes typing {
+            0%, 60%, 100% {
+                transform: translateY(0);
+                opacity: 0.7;
+            }
+            30% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+        }
+
+        .chat-input-area {
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            gap: 0.8rem;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 0.8rem;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            color: #fff;
+            font-size: 0.95rem;
+            resize: none;
+            max-height: 100px;
+            font-family: inherit;
+        }
+
+        .chat-input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .chat-input:focus {
+            outline: none;
+            border-color: #e57373;
+        }
+
+        .chat-send {
+            background: linear-gradient(135deg, #b21f1f 0%, #5e35b1 100%);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .chat-send:hover {
+            transform: scale(1.1);
+        }
+
+        .chat-send::before {
+            content: '➤';
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .admin-login-container {
+            padding: 1rem;
+            background: rgba(229, 115, 115, 0.1);
+            border-top: 1px solid rgba(229, 115, 115, 0.3);
+        }
+
+        .admin-login-input {
+            width: 100%;
+            padding: 0.8rem;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            color: #fff;
+            margin-bottom: 0.5rem;
+        }
+
+        .admin-login-input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .admin-login-btn {
+            width: 100%;
+            padding: 0.8rem;
+            background: linear-gradient(135deg, #e57373 0%, #b21f1f 100%);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .admin-login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(229, 115, 115, 0.4);
+        }
+
+        .online-count {
+            position: absolute;
+            bottom: -8px;
+            right: -8px;
+            background: #4caf50;
+            color: white;
+            border-radius: 12px;
+            padding: 2px 8px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            border: 2px solid rgba(10, 10, 31, 0.98);
+        }
+
+        /* Light Mode */
+        body.light-mode {
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+            color: #333;
+        }
+
+        body.light-mode .navbar,
+        body.light-mode footer {
+            background: rgba(255, 255, 255, 0.95);
+            color: #333;
+        }
+
+        body.light-mode .nav-links a,
+        body.light-mode .nav-logo {
+            color: #333;
+        }
+
+        body.light-mode .stat-card,
+        body.light-mode .feature-card,
+        body.light-mode .team-card,
+        body.light-mode .faq-item,
+        body.light-mode .contact-card {
+            background: rgba(255, 255, 255, 0.8);
+            color: #333;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                right: -100%;
+                background: rgba(10, 10, 31, 0.98);
+                width: 70%;
+                height: calc(100vh - 70px);
+                flex-direction: column;
+                padding: 2rem;
+                transition: right 0.3s ease;
+                border-left: 2px solid rgba(178, 31, 31, 0.3);
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+                letter-spacing: 3px;
+            }
+
+            .hero .tagline {
+                font-size: 1.3rem;
+            }
+
+            .hero .description {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .chat-container {
+                width: calc(100% - 40px);
+                height: calc(100vh - 150px);
+                left: 20px;
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .hero-logo {
+                width: 150px;
+                height: 150px;
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Stars Background -->
+    <div class="stars" id="starsContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="nav-logo">WAR</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#team">القيادة</a></li>
+            <li><a href="#faq">الأسئلة</a></li>
+            <li><a href="#contact">التواصل</a></li>
+        </ul>
+        <div class="nav-right">
+            <button id="themeToggle" onclick="toggleTheme()">🌙</button>
+            <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-logo">⚔️</div>
+            <h1>WAR</h1>
+            <p class="tagline">كلان النخبة في صخب Discord</p>
+            <p class="description">
+                كلان WAR - رمز القوة والشرف في سيرفر صخب Discord. نحن عائلة حقيقية من 9 أعضاء نخبة، 
+                نلتزم بالاحترام والنشاط اليومي. انضم لأقوى كلان في صخب وكن جزءاً من الأسطورة!
+            </p>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">9</span>
+                    <span class="stat-label">أعضاء نخبة</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">30K+</span>
+                    <span class="stat-label">عضو في صخب</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2025</span>
+                    <span class="stat-label">العودة القوية</span>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="https://discord.gg/sakhab" class="btn btn-primary">انضم لصخب Discord</a>
+                <a href="#contact" class="btn btn-secondary">تواصل معنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="container">
+            <h2 class="section-title">لماذا WAR؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👑</div>
+                    <h3>قيادة قوية</h3>
+                    <p>قيادة محترفة وداعمة تقود الكلان نحو القمة بحكمة وعدالة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔥</div>
+                    <h3>نشاط دائم</h3>
+                    <p>نشاط يومي مستمر وفعاليات حصرية تجمع العائلة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>عائلة حقيقية</h3>
+                    <p>أكثر من مجرد كلان - نحن عائلة تدعم بعضها</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚔️</div>
+                    <h3>تاريخ عريق</h3>
+                    <p>منذ 2023، كلان WAR رمز للقوة والشرف في صخب</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>معايير عالية</h3>
+                    <p>نختار الأفضل فقط - الالتزام والاحترام أساس</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌟</div>
+                    <h3>تطور مستمر</h3>
+                    <p>نسعى دائماً للتطور والتحسين المستمر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team">
+        <div class="container">
+            <h2 class="section-title">قيادة WAR</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">👑</div>
+                    <h3>ES</h3>
+                    <p class="team-role">القائد الأعلى</p>
+                    <p>صاحب الرؤية والقيادة الحكيمة لكلان WAR</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">⚔️</div>
+                    <h3>ABO Majed 3m</h3>
+                    <p class="team-role">نائب القائد</p>
+                    <p>ركن أساسي في إدارة وتنظيم الكلان</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">🛡️</div>
+                    <h3>M7MD</h3>
+                    <p class="team-role">نائب القائد</p>
+                    <p>قوة داعمة ومحفزة للأعضاء والكلان</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">الأسئلة الشائعة</h2>
+            <div class="faq-search">
+                <input type="text" id="faqSearch" placeholder="ابحث عن سؤالك..." oninput="searchFAQ()">
+            </div>
+            <div class="faq-list" id="faqList"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>Discord</h3>
+                    <a href="https://discord.gg/sakhab" class="contact-link">انضم لصخب</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">👤</div>
+                    <h3>تواصل مباشر</h3>
+                    <p class="contact-link">تواصل عبر Discord</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>الدعم</h3>
+                    <p class="contact-link">عبر سيرفر صخب</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#features">المميزات</a>
+            <a href="#team">القيادة</a>
+            <a href="#faq">الأسئلة</a>
+            <a href="#contact">التواصل</a>
+        </div>
+        <p>&copy; 2025 كلان WAR - جميع الحقوق محفوظة</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">صُنع بـ ❤️ لأقوى كلان في صخب</p>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" onclick="scrollToTop()">↑</button>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <div class="chat-button" onclick="toggleChat()">
+            <span class="chat-badge" id="chatBadge">0</span>
+            <span class="online-count" id="onlineCount">0</span>
+        </div>
+        <div class="chat-container" id="chatContainer">
+            <div class="chat-header">
+                💬 دردشة WAR المباشرة
+            </div>
+            <div class="chat-messages" id="chatMessages"></div>
+            <div class="typing-indicator" id="chatTyping">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="admin-login-container" id="adminLoginContainer">
+                <input type="password" id="adminPassword" class="admin-login-input" placeholder="رمز الإدارة للدخول كمشرف">
+                <button class="admin-login-btn" onclick="adminLogin()">دخول كإدارة 👑</button>
+            </div>
+            <div class="chat-input-area">
+                <textarea 
+                    id="chatInput" 
+                    class="chat-input" 
+                    placeholder="اكتب رسالتك..."
+                    rows="1"
+                    onkeypress="handleEnter(event)"
+                ></textarea>
+                <button class="chat-send" onclick="sendMessage()"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+    <script>
+        // ============================================
+        // Firebase Configuration
+        // ============================================
+        const firebaseConfig = {
+            apiKey: "AIzaSyDIulGL8MEOZTQwRkkhQQoIT_c8w3n300Y",
+            authDomain: "wars5b.firebaseapp.com",
+            projectId: "wars5b",
+            storageBucket: "wars5b.firebasestorage.app",
+            messagingSenderId: "993213410174",
+            appId: "1:993213410174:web:ba488e2104982bc51e612f",
+            measurementId: "G-TM9Y15WJRX"
+        };
+
+        // Initialize Firebase
+        let app, database, messagesRef, onlineRef;
+        let firebaseInitialized = false;
+
+        try {
+            app = firebase.initializeApp(firebaseConfig);
+            database = firebase.database();
+            messagesRef = database.ref('messages');
+            onlineRef = database.ref('online');
+            firebaseInitialized = true;
+            console.log('✅ Firebase initialized successfully');
+        } catch (error) {
+            console.error('❌ Firebase initialization error:', error);
+            firebaseInitialized = false;
+        }
+
+        // ============================================
+        // Chat Variables
+        // ============================================
+        const ADMIN_PASSWORD = "war2025admin";
+        let isAdmin = false;
+        let userNumber = Math.floor(Math.random() * 10000);
+        let adminNumber = 0;
+        let messageCount = 0;
+        let userId = 'user_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+        let isFirstLoad = true;
+
+        const botResponses = [
+            "مرحباً! كيف يمكنني مساعدتك؟ 👋",
+            "شكراً لتواصلك معنا! 🙏",
+            "سنرد عليك قريباً جداً! ⏰",
+            "نحن هنا للمساعدة! 💪",
+            "رسالتك وصلت للإدارة! ✅"
+        ];
+
+        // ============================================
+        // Initialize Chat
+        // ============================================
+        function initializeChat() {
+            if (!firebaseInitialized) {
+                addLocalMessage('bot', '⚠️ الشات غير متصل حالياً. يرجى المحاولة لاحقاً.');
+                return;
+            }
+
+            // Track online users
+            const myConnectionRef = onlineRef.push();
+            myConnectionRef.set(true);
+            myConnectionRef.onDisconnect().remove();
+
+            // Update online count
+            onlineRef.on('value', (snapshot) => {
+                const count = snapshot.numChildren();
+                document.getElementById('onlineCount').textContent = count;
+            });
+
+            // Load existing messages first
+            messagesRef.limitToLast(50).once('value', (snapshot) => {
+                snapshot.forEach((childSnapshot) => {
+                    const msg = childSnapshot.val();
+                    displayMessage(msg, true);
+                });
+                isFirstLoad = false;
+            });
+
+            // Listen for new messages
+            messagesRef.on('child_added', (snapshot) => {
+                if (!isFirstLoad) {
+                    const msg = snapshot.val();
+                    displayMessage(msg, false);
+                }
+            });
+
+            // Welcome message
+            addLocalMessage('bot', `مرحباً بك في دردشة WAR! 👋 أنت الآن متصل.`);
+        }
+
+        // ============================================
+        // Send Message
+        // ============================================
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (message === '') return;
+
+            if (!firebaseInitialized) {
+                alert('الشات غير متصل حالياً. يرجى المحاولة لاحقاً.');
+                return;
+            }
+
+            const author = isAdmin ? `إدارة ${adminNumber}` : `مستخدم ${userNumber}`;
+            const type = isAdmin ? 'admin' : 'user';
+            
+            const messageData = {
+                type: type,
+                content: message,
+                author: author,
+                timestamp: firebase.database.ServerValue.TIMESTAMP,
+                userId: userId
+            };
+
+            // Send to Firebase
+            messagesRef.push(messageData)
+                .then(() => {
+                    console.log('✅ Message sent successfully');
+                })
+                .catch((error) => {
+                    console.error('❌ Error sending message:', error);
+                    alert('حدث خطأ في إرسال الرسالة. حاول مرة أخرى.');
+                });
+
+            input.value = '';
+            input.style.height = 'auto';
+
+            // Bot response only for non-admin messages
+            if (!isAdmin) {
+                setTimeout(() => {
+                    showTyping();
+                    setTimeout(() => {
+                        hideTyping();
+                        const randomResponse = botResponses[Math.floor(Math.random() * botResponses.length)];
+                        const botMessage = {
+                            type: 'bot',
+                            content: randomResponse,
+                            author: 'البوت',
+                            timestamp: firebase.database.ServerValue.TIMESTAMP,
+                            userId: 'bot'
+                        };
+                        messagesRef.push(botMessage);
+                    }, 2000);
+                }, 500);
+            }
+        }
+
+        // ============================================
+        // Display Message
+        // ============================================
+        function displayMessage(msg, isInitialLoad = false) {
+            const messagesContainer = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${msg.type}`;
+            
+            let authorName = msg.author;
+            if (msg.type === 'bot') {
+                authorName = '🤖 ' + msg.author;
+            } else if (msg.type === 'admin') {
+                authorName = '👑 ' + msg.author;
+            } else {
+                authorName = '👤 ' + msg.author;
+            }
+
+            const time = msg.timestamp ? new Date(msg.timestamp).toLocaleTimeString('ar-SA', {
+                hour: '2-digit',
+                minute: '2-digit'
+            }) : getCurrentTime();
+
+            messageDiv.innerHTML = `
+                <div class="message-header">
+                    <span class="message-author ${msg.type}">${authorName}</span>
+                    <span class="message-time">${time}</span>
+                </div>
+                <div class="message-content">${escapeHtml(msg.content)}</div>
+            `;
+            
+            messagesContainer.appendChild(messageDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+
+            // Update badge if chat is closed AND not initial load AND not my message
+            if (!isInitialLoad && !document.getElementById('chatContainer').classList.contains('active') && msg.userId !== userId) {
+                updateBadge();
+            }
+        }
+
+        // ============================================
+        // Add Local Message
+        // ============================================
+        function addLocalMessage(type, content, author = null) {
+            const msg = {
+                type: type,
+                content: content,
+                author: author || (type === 'bot' ? 'البوت' : ''),
+                timestamp: Date.now(),
+                userId: 'system'
+            };
+            displayMessage(msg, true);
+        }
+
+        // ============================================
+        // Admin Login
+        // ============================================
+        function adminLogin() {
+            const password = document.getElementById('adminPassword').value;
+            if (password === ADMIN_PASSWORD) {
+                isAdmin = true;
+                adminNumber++;
+                document.getElementById('adminLoginContainer').style.display = 'none';
+                addLocalMessage('bot', `مرحباً إدارة ${adminNumber}! تم تسجيل دخولك بنجاح 👑`);
+                document.getElementById('adminPassword').value = '';
+            } else {
+                alert('رمز الإدارة غير صحيح!');
+            }
+        }
+
+        // ============================================
+        // Helper Functions
+        // ============================================
+        function toggleChat() {
+            const container = document.getElementById('chatContainer');
+            container.classList.toggle('active');
+            if (container.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+                resetBadge();
+            }
+        }
+
+        function showTyping() {
+            document.getElementById('chatTyping').classList.add('active');
+            const messagesContainer = document.getElementById('chatMessages');
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function hideTyping() {
+            document.getElementById('chatTyping').classList.remove('active');
+        }
+
+        function updateBadge() {
+            messageCount++;
+            document.getElementById('chatBadge').textContent = messageCount;
+        }
+
+        function resetBadge() {
+            messageCount = 0;
+            document.getElementById('chatBadge').textContent = '0';
+        }
+
+        function getCurrentTime() {
+            return new Date().toLocaleTimeString('ar-SA', {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+        }
+
+        function escapeHtml(text) {
+            const map = {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#039;'
+            };
+            return text.replace(/[&<>"']/g, m => map[m]);
+        }
+
+        function handleEnter(event) {
+            if (event.key === 'Enter' && !event.shiftKey) {
+                event.preventDefault();
+                sendMessage();
+            }
+        }
+
+        // Auto-resize textarea
+        document.getElementById('chatInput').addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 100) + 'px';
+        });
+
+        // Initialize chat on load
+        window.addEventListener('load', initializeChat);
+
+        // ============================================
+        // Other Website Functions
+        // ============================================
+        
+        // Stars
+        function createStars() {
+            const container = document.getElementById('starsContainer');
+            for (let i = 0; i < 120; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.width = Math.random() * 3 + 'px';
+                star.style.height = star.style.width;
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.animationDelay = Math.random() * 3 + 's';
+                container.appendChild(star);
+            }
+        }
+        createStars();
+
+        // Mobile Menu
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            const menuToggle = document.getElementById('menuToggle');
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        }
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+                document.getElementById('menuToggle').classList.remove('active');
+            });
+        });
+
+        // Back to Top
+        window.addEventListener('scroll', function() {
+            const btn = document.getElementById('backToTop');
+            btn.classList.toggle('visible', window.pageYOffset > 300);
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Theme Toggle
+        function toggleTheme() {
+            document.body.classList.toggle('light-mode');
+            const btn = document.getElementById('themeToggle');
+            btn.textContent = document.body.classList.contains('light-mode') ? '☀️' : '🌙';
+        }
+
+        // FAQ
+        const faqData = [
+            { q: "كيف أنضم لكلان WAR؟", a: "انضم لسيرفر صخب، توجه لقناة التقديم، املأ النموذج وانتظر الموافقة." },
+            { q: "ما هي الشروط؟", a: "لفل 10 كتابي، لفل 5 صوتي، الاحترام والالتزام." },
+            { q: "ما هو سيرفر صخب؟", a: "أكبر مجتمع عربي على Discord للألعاب، يضم 30,000+ عضو نشط." },
+            { q: "متى تأسس الكلان؟", a: "تأسس في 2023، توقف في 2024، وعاد في 2025 بقوة." },
+            { q: "من هم القيادة؟", a: "ES كالقائد الأعلى، و ABO Majed 3m و M7MD كنواب للقيادة." },
+            { q: "كم عدد الأعضاء؟", a: "الكلان يضم 9 أعضاء نخبة ملتزمين." },
+            { q: "هل الكلان نشط؟", a: "نعم! النشاط يومي ومستمر." },
+            { q: "ما مميزات الانضمام؟", a: "عائلة حقيقية، فعاليات حصرية، دعم القيادة." },
+            { q: "هل هناك رسوم؟", a: "لا! الانضمام مجاني 100%." },
+            { q: "ماذا لو لم استطع تحقيق الشروط؟", a: "تواصل مع القيادة وقدم عذرك المقبول." }
+        ];
+
+        function generateFAQ() {
+            const list = document.getElementById('faqList');
+            list.innerHTML = faqData.map((item, i) => `
+                <div class="faq-item" data-question="${item.q.toLowerCase()}">
+                    <div class="faq-question" onclick="toggleFAQ(${i})">
+                        <span>${item.q}</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer"><p>${item.a}</p></div>
+                </div>
+            `).join('');
+        }
+
+        function toggleFAQ(index) {
+            const items = document.querySelectorAll('.faq-item');
+            const item = items[index];
+            const isActive = item.classList.contains('active');
+            items.forEach(i => i.classList.remove('active'));
+            if (!isActive) item.classList.add('active');
+        }
+
+        function searchFAQ() {
+            const searchTerm = document.getElementById('faqSearch').value.toLowerCase();
+            const items = document.querySelectorAll('.faq-item');
+            
+            items.forEach(item => {
+                const question = item.getAttribute('data-question');
+                if (question.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        generateFAQ();
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+</script>
+</body>
+</html>
